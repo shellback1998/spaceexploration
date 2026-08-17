@@ -1,16 +1,24 @@
 body {
-    color: white;
-    background-image: url("images/universe.jpg");
-    background-size: cover;
+    color: #82a5ca;
     text-align: center;
     font-family: "Orbitron", Serif;
+    margin: 0;
 }
+
+#hero {
+    background-image: url("images/galaxy.webp");
+    background-size: cover;
+    padding: 10px 0 40px 0;
+}
+
 
 .btn {
     padding: 6px 12px;
     background: white;
     border: none;
     font-family: inherit;
+    color: #82a5ca;
+    font-weight: bold;
 }
 
 .underline {
